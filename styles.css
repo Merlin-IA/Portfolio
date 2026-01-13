@@ -4,13 +4,28 @@ header {
     text-align: center;
     padding: 10px 0;
     margin: 0;
+}
 
+ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #9993cc;
+}
+ul li {
+    display: inline;
+}
+li a {
+    display: inline-block;
+    color: white;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
 }
 
 li {
-    margin: 5px 0;
-    float: left;
-    flex-wrap: nowrap;
+    display: inline;
 }
 
 nav{
@@ -47,3 +62,21 @@ footer {
     float: left;
 }
 
+
+.cinzel-decorative-regular {
+  font-family: "Cinzel Decorative", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.cinzel-decorative-bold {
+  font-family: "Cinzel Decorative", serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.cinzel-decorative-black {
+  font-family: "Cinzel Decorative", serif;
+  font-weight: 900;
+  font-style: normal;
+}
