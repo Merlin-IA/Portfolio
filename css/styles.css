@@ -80,3 +80,27 @@ footer {
   font-weight: 900;
   font-style: normal;
 }
+
+button {
+    box-shadow: 0 4px 8px 0 rgba(red, green, blue, alpha);
+    transition: 0.3s;
+    width: 10%;
+    color: rgba(red, green, blue, alpha);
+    border-radius: 10px;
+}
+
+.animate{
+    animation: pop 0.2s ease;
+}
+
+@keyframes pop {
+    0%{
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1,2);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
